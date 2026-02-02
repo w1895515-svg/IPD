@@ -8,7 +8,7 @@ const SubjectDetails = ({ subject }) => {
   const handleClick = async () => {
     if (!user) return
 
-    const response = await fetch('/api/subjects/' + subject._id, {
+    const response = await fetch('https://ipd-g7y2.onrender.com/api/subjects/' + subject._id, {
       method: 'DELETE',
       headers: {
         Authorization: `Bearer ${user.token}`

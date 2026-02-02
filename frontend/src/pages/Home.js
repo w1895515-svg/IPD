@@ -11,7 +11,7 @@ const Home = () => {
 useEffect(() => {
   const fetchSubjects = async () => {
     try {
-    const response = await fetch('http://localhost:5050/api/subject')
+    const response = await fetch('https://ipd-g7y2.onrender.com/api/subject')
     
     const json = await response.json()
 
