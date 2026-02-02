@@ -9,7 +9,7 @@ const userRoutes = require('./routes/user')
 const app = express()
 
 // middleware
-app.use(cors({ origin: 'https://ipd-1-ogw5.onrender.com',}))
+app.use(cors({ origin: 'https://ipd-1-ogw5.onrender.com', credentials: true}))
 app.use(express.json())
 
 app.use((req, res, next) => {
